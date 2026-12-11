@@ -1,5 +1,5 @@
 {% set name = "sleepecg" %}
-{% set version = "0.6.0" %}
+{% set version = "1.0.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 474eee95698d2774ccd221f9d0dfa9048e8360b9b155673f90eec8dc5d677de3
+  sha256: 77f583b5d3d8154936bfc0b65836b08d9d99fe43ae25d460205edb96f9d4d051
 
 build:
   number: 0
